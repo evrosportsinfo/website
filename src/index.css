@@ -1315,10 +1315,3 @@ img[alt*="logo" i],
 .logo-mark img {
   border-radius: 12px;
 }
-
-/* Hide Netlify badge */
-#netlify-badge,
-iframe[src*="netlify"],
-a[href*="netlify.com"][aria-label*="Netlify"] {
-  display: none !important;
-}
