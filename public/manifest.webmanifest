@@ -1,0 +1,24 @@
+{
+  "name": "EVRO Custom Sportswear Manufacturing",
+  "short_name": "EVRO",
+  "description": "Made-to-order custom sportswear and apparel manufacturing in Sialkot, Pakistan.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#282829",
+  "icons": [
+    {
+      "src": "/assets/evro-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/evro-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
